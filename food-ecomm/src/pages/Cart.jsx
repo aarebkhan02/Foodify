@@ -28,7 +28,7 @@ if (cart.length === 0) {
       {/* Button */}
       <Link
         to="/menu"
-        className="bg-[#540863] hover:bg-[#6d2c86] transition text-white py-3 px-8 rounded-full text-lg font-medium"
+        className="bg-brand-dark hover:bg-brand-dark-hover transition text-white py-3 px-8 rounded-full text-lg font-medium"
       >
         Browse Menu
       </Link>
@@ -41,7 +41,7 @@ if (cart.length === 0) {
 
   return (
     <div className="px-6 md:px-12 py-10">
-      <h2 className="text-3xl font-bold text-[#540863] mb-8">Order Summary</h2>
+      <h2 className="text-3xl font-bold text-brand-dark mb-8">Order Summary</h2>
 
       <div className="grid md:grid-cols-3 gap-8">
         {/* ITEMS */}
@@ -52,7 +52,7 @@ if (cart.length === 0) {
 
               <div className="flex-1">
                 <h3 className="font-semibold">{item.name}</h3>
-                <p className="text-[#85409D] font-bold">₹{item.price}</p>
+                <p className="text-brand-primary font-bold">₹{item.price}</p>
 
                 <div className="flex items-center gap-3 mt-3">
                   <button onClick={() => decreaseQty(item.id)} className="px-3 py-1 border rounded">−</button>
@@ -74,7 +74,7 @@ if (cart.length === 0) {
         {/* TOTAL */}
         {/* TOTAL / BILL DETAILS */}
         <div className="bg-white p-6 rounded-2xl shadow-md h-fit border border-gray-100">
-          <h3 className="font-semibold text-lg mb-5 text-[#540863]">Price Details</h3>
+          <h3 className="font-semibold text-lg mb-5 text-brand-dark">Price Details</h3>
 
           {/** Calculations */}
           {(() => {
@@ -135,7 +135,7 @@ if (cart.length === 0) {
                   </p>
                 )}
 
-                <button className="w-full mt-6 bg-[#85409D] hover:bg-[#6d2c86] transition text-white py-3 rounded-full font-medium shadow" onClick={() => Navigate("/place-order")}>
+                <button className="w-full mt-6 bg-brand-primary hover:bg-brand-primary-hover transition text-white py-3 rounded-full font-medium shadow" onClick={() => Navigate("/place-order")}>
                   Place Order
                 </button>
               </>

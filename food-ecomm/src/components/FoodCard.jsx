@@ -48,7 +48,7 @@ export default function FoodCard({ item, addToCart }) {
 
       {/* CONTENT */}
       <div className="p-3 sm:p-5 flex flex-col gap-2">
-        <h3 className="font-semibold text-base sm:text-lg md:text-xl text-gray-800 group-hover:text-purple-700 transition-colors">
+        <h3 className="font-semibold text-base sm:text-lg md:text-xl text-gray-800 group-hover:text-brand-primary transition-colors">
           {item.name}
         </h3>
 
@@ -59,7 +59,7 @@ export default function FoodCard({ item, addToCart }) {
         )}
 
         <div className="flex justify-between items-center mt-2">
-          <span className="text-lg sm:text-xl md:text-2xl font-bold text-[#540863]">
+          <span className="text-lg sm:text-xl md:text-2xl font-bold text-brand-dark">
             ₹{item.price}
           </span>
 
@@ -69,7 +69,7 @@ export default function FoodCard({ item, addToCart }) {
                         font-semibold shadow transition-all duration-300
               ${added
                 ? "bg-green-500 text-white"
-                : "bg-gradient-to-r from-[#85409D] to-[#C67BCF] text-white hover:scale-105"} 
+                : "bg-gradient-to-r from-brand-primary to-brand-secondary text-white hover:scale-105"} 
             `}
           >
             {added ? "Added ✓" : "Add"}

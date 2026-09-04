@@ -29,7 +29,7 @@ export default function Home() {
   }
 
   return (
-    <div className="bg-gray-50">
+    <div className="bg-brand-cream/30">
 
       {/* HERO CAROUSEL */}
      <section className="relative h-[70vh] md:h-[90vh] overflow-hidden max-w-7xl mx-auto">
@@ -67,7 +67,7 @@ export default function Home() {
 
       <Link
         to="/menu"
-        className="inline-block bg-[#85409D] hover:bg-[#92487A] transition px-8 py-3 rounded-full font-semibold shadow-lg"
+        className="inline-block bg-brand-primary hover:bg-brand-primary-hover transition px-8 py-3 rounded-full font-semibold shadow-lg"
       >
         View Menu
       </Link>
@@ -107,7 +107,7 @@ export default function Home() {
 
       {/* CATEGORIES */}
       <section className="px-6 md:px-12 py-14 max-w-7xl mx-auto">
-  <h2 className="text-3xl font-bold text-[#540863] mb-8">
+  <h2 className="text-3xl font-bold text-brand-dark mb-8">
     Categories
   </h2>
 

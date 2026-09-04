@@ -51,7 +51,7 @@ export default function AuthPage() {
   const isLogin = tab === "login";
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-purple-100 to-pink-100 p-4">
+    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-brand-cream to-brand-primary/10 p-4">
       {/* Perspective wrapper for 3D flip */}
       <div className="w-full max-w-md perspective">
         <motion.div
@@ -62,7 +62,7 @@ export default function AuthPage() {
         >
           {/* Login Front */}
           <div
-            className="absolute inset-0 rounded-3xl p-8 flex flex-col justify-between bg-[#540863] text-white shadow-xl"
+            className="absolute inset-0 rounded-3xl p-8 flex flex-col justify-between bg-brand-dark text-white shadow-xl"
             style={{ backfaceVisibility: "hidden" }}
           >
             {/* Tabs */}
@@ -99,7 +99,7 @@ export default function AuthPage() {
               />
               <button
                 onClick={handleLogin}
-                className="bg-gradient-to-r from-[#85409D] to-[#C67BCF] text-white py-2 rounded-xl shadow-md hover:scale-105 transition"
+                className="bg-gradient-to-r from-brand-primary to-brand-secondary text-white py-2 rounded-xl shadow-md hover:scale-105 transition"
               >
                 Login
               </button>
@@ -108,7 +108,7 @@ export default function AuthPage() {
             {/* Link */}
             <div className="text-center mt-4 text-white/70">
               Don't have an account?{" "}
-              <button className="text-purple-300 font-semibold" onClick={() => setTab("signup")}>
+              <button className="text-brand-secondary font-semibold" onClick={() => setTab("signup")}>
                 Sign Up
               </button>
             </div>
@@ -128,7 +128,7 @@ export default function AuthPage() {
                 Login
               </button>
               <button
-                className="px-6 py-2 rounded-t-xl font-semibold bg-gradient-to-r bg-[#540863] text-white shadow-md"
+                className="px-6 py-2 rounded-t-xl font-semibold bg-brand-dark text-white shadow-md"
                 onClick={() => setTab("signup")}
               >
                 Sign Up
@@ -160,7 +160,7 @@ export default function AuthPage() {
               />
               <button
                 onClick={handleSignUp}
-                className="bg-gradient-to-r bg-[#540863] text-white py-2 rounded-xl shadow-md hover:scale-105 transition"
+                className="bg-brand-primary text-white py-2 rounded-xl shadow-md hover:scale-105 transition"
               >
                 Sign Up
               </button>
@@ -169,7 +169,7 @@ export default function AuthPage() {
             {/* Link */}
             <div className="text-center mt-4 text-gray-500">
               Already have an account?{" "}
-              <button className="text-[#540863] font-semibold" onClick={() => setTab("login")}>
+              <button className="text-brand-dark font-semibold" onClick={() => setTab("login")}>
                 Login
               </button>
             </div>
@@ -187,8 +187,8 @@ export default function AuthPage() {
           transition: all 0.2s;
         }
         .input:focus {
-          border-color: #85409d;
-          box-shadow: 0 0 0 3px rgba(133, 64, 157, 0.2);
+          border-color: #e0533c;
+          box-shadow: 0 0 0 3px rgba(224, 83, 60, 0.2);
         }
         .dark-input {
           background-color: rgba(255,255,255,0.1);

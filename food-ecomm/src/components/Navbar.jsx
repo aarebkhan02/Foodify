@@ -10,7 +10,7 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
 
   return (
-    <nav className="bg-[#540863] text-white px-6 py-4">
+    <nav className="bg-brand-dark text-white px-6 py-4">
       <div className="max-w-7xl mx-auto flex justify-between items-center">
         {/* Logo */}
         <Link to="/" className="text-2xl font-bold">
@@ -19,13 +19,13 @@ export default function Navbar() {
 
         {/* Desktop Links */}
         <div className="hidden md:flex gap-6 items-center text-sm font-medium">
-          <Link to="/" className="hover:text-[#92487A]">Home</Link>
-          <Link to="/menu" className="hover:text-[#92487A]">Menu</Link>
+          <Link to="/" className="hover:text-brand-accent">Home</Link>
+          <Link to="/menu" className="hover:text-brand-accent">Menu</Link>
 
-          <Link to="/cart" className="relative hover:text-[#92487A]">
+          <Link to="/cart" className="relative hover:text-brand-accent">
             Cart
             {count > 0 && (
-              <span className="absolute -top-2 -right-3 bg-[#92487A] text-xs px-2 rounded-full">
+              <span className="absolute -top-2 -right-3 bg-brand-primary text-xs px-2 rounded-full">
                 {count}
               </span>
             )}
@@ -33,13 +33,13 @@ export default function Navbar() {
 
           <Link
             to="/auth"
-            className="bg-white text-purple-700 px-3 py-1 rounded-lg text-xs hover:bg-gray-100 transition"
+            className="bg-white text-brand-dark px-3 py-1 rounded-lg text-xs hover:bg-gray-100 transition"
           >
             Login
           </Link>
           <Link
             to="/auth"
-            className="bg-gradient-to-r from-[#85409D] to-[#C67BCF] text-white px-3 py-1 rounded-lg text-xs hover:scale-105 transition"
+            className="bg-gradient-to-r from-brand-primary to-brand-secondary text-white px-3 py-1 rounded-lg text-xs hover:scale-105 transition"
           >
             Sign Up
           </Link>
@@ -55,14 +55,14 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden mt-2 flex flex-col gap-3 bg-[#540863] p-4 rounded-xl shadow-lg">
-          <Link to="/" className="hover:text-[#92487A]" onClick={() => setIsOpen(false)}>Home</Link>
-          <Link to="/menu" className="hover:text-[#92487A]" onClick={() => setIsOpen(false)}>Menu</Link>
+        <div className="md:hidden mt-2 flex flex-col gap-3 bg-brand-dark p-4 rounded-xl shadow-lg">
+          <Link to="/" className="hover:text-brand-accent" onClick={() => setIsOpen(false)}>Home</Link>
+          <Link to="/menu" className="hover:text-brand-accent" onClick={() => setIsOpen(false)}>Menu</Link>
 
-          <Link to="/cart" className="relative hover:text-[#92487A]" onClick={() => setIsOpen(false)}>
+          <Link to="/cart" className="relative hover:text-brand-accent" onClick={() => setIsOpen(false)}>
             Cart
             {count > 0 && (
-              <span className="absolute -top-2 -right-3 bg-[#92487A] text-xs px-2 rounded-full">
+              <span className="absolute -top-2 -right-3 bg-brand-primary text-xs px-2 rounded-full">
                 {count}
               </span>
             )}
@@ -70,14 +70,14 @@ export default function Navbar() {
 
           <Link
             to="/auth"
-            className="bg-white  text-purple-700 px-3 py-1 rounded-lg text-md flex justify-center hover:bg-gray-100 transition"
+            className="bg-white text-brand-dark px-3 py-1 rounded-lg text-md flex justify-center hover:bg-gray-100 transition"
             onClick={() => setIsOpen(false)}
           >
             Login
           </Link>
           <Link
             to="/auth"
-            className="bg-gradient-to-r from-[#85409D] to-[#C67BCF] text-white flex  justify-center px-3 py-1 rounded-lg text-md hover:scale-105 transition"
+            className="bg-gradient-to-r from-brand-primary to-brand-secondary text-white flex justify-center px-3 py-1 rounded-lg text-md hover:scale-105 transition"
             onClick={() => setIsOpen(false)}
           >
             Sign Up

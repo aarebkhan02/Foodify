@@ -82,16 +82,16 @@ export default function PlaceOrder() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-purple-50 p-4 md:p-10">
+    <div className="min-h-screen bg-gradient-to-br from-brand-cream/60 to-brand-cream p-4 md:p-10">
       <div className="max-w-6xl mx-auto grid lg:grid-cols-3 gap-8">
 
         {/* ================= ADDRESS SECTION ================= */}
-        <div className="lg:col-span-2 bg-white/80 backdrop-blur-lg shadow-xl rounded-3xl p-6 border border-purple-100">
+        <div className="lg:col-span-2 bg-white/80 backdrop-blur-lg shadow-xl rounded-3xl p-6 border border-stone-200/50">
           <div className="flex justify-between items-center mb-5">
-            <h2 className="text-2xl font-bold text-[#540863]">Delivery Address</h2>
+            <h2 className="text-2xl font-bold text-brand-dark">Delivery Address</h2>
             <button
               onClick={() => setShowForm(!showForm)}
-              className="bg-gradient-to-r from-[#85409D] to-[#C67BCF] text-white px-4 py-2 rounded-xl text-sm shadow-md hover:scale-105 transition"
+              className="bg-gradient-to-r from-brand-primary to-brand-secondary text-white px-4 py-2 rounded-xl text-sm shadow-md hover:scale-105 transition"
             >
               + Add Address
             </button>
@@ -99,7 +99,7 @@ export default function PlaceOrder() {
 
           {/* ADD FORM */}
           {showForm && (
-            <div className="bg-purple-50 border border-purple-200 p-4 rounded-2xl mb-6 grid gap-3">
+            <div className="bg-brand-cream/50 border border-stone-200/60 p-4 rounded-2xl mb-6 grid gap-3">
               <input
                 placeholder="Full Name"
                 value={form.name}
@@ -132,7 +132,7 @@ export default function PlaceOrder() {
               />
               <button
                 onClick={handleSaveAddress}
-                className="bg-purple-600 text-white py-2 rounded-xl hover:bg-purple-700 transition"
+                className="bg-brand-primary text-white py-2 rounded-xl hover:bg-brand-primary-hover transition"
               >
                 Save Address
               </button>
@@ -147,7 +147,7 @@ export default function PlaceOrder() {
                 onClick={() => setSelected(i)}
                 className={`p-4 rounded-2xl border cursor-pointer shadow-sm transition-all
                   ${selected === i
-                    ? "border-purple-600 bg-purple-50 shadow-md"
+                    ? "border-brand-primary bg-brand-primary/5 shadow-md"
                     : "border-gray-200 bg-white hover:shadow-md"}`}
               >
                 <div className="flex justify-between items-start">
@@ -171,8 +171,8 @@ export default function PlaceOrder() {
         </div>
 
         {/* ================= ORDER SUMMARY ================= */}
-        <div className="bg-white/90 backdrop-blur-lg shadow-xl rounded-3xl p-6 border border-purple-100 h-fit sticky top-6">
-          <h2 className="text-xl font-bold text-[#540863] mb-4">Order Summary</h2>
+        <div className="bg-white/90 backdrop-blur-lg shadow-xl rounded-3xl p-6 border border-stone-200/50 h-fit sticky top-6">
+          <h2 className="text-xl font-bold text-brand-dark mb-4">Order Summary</h2>
 
           <div className="space-y-3 max-h-64 overflow-y-auto pr-2">
             {cart.map(item => (
@@ -190,7 +190,7 @@ export default function PlaceOrder() {
             </div>
             <div className="flex justify-between text-lg font-bold">
               <span>Total</span>
-              <span className="text-purple-700">₹{total}</span>
+              <span className="text-brand-primary">₹{total}</span>
             </div>
           </div>
 
@@ -204,7 +204,7 @@ export default function PlaceOrder() {
             className={`w-full mt-5 py-3 rounded-xl text-white font-semibold shadow-md transition
               ${selected === null || cart.length === 0
                 ? "bg-gray-400"
-                : "bg-gradient-to-r from-[#85409D] to-[#C67BCF] hover:scale-105"}`}
+                : "bg-gradient-to-r from-brand-primary to-brand-secondary hover:scale-105"}`}
           >
             Confirm Order
           </button>

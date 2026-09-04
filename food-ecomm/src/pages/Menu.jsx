@@ -39,14 +39,14 @@ export default function Menu() {
   }
 
   return (
-    <div className="bg-gradient-to-br from-gray-50 to-gray-100 min-h-screen">
+    <div className="bg-gradient-to-br from-brand-cream/40 to-brand-cream min-h-screen">
 
       {/* 🔥 STICKY FILTER BAR */}
       <div className="sticky top-0 z-20 backdrop-blur-lg bg-white/70 border-b border-gray-200 shadow-sm py-3 sm:py-5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
 
           {/* HEADER */}
-          <h2 className="text-2xl sm:text-3xl font-bold text-[#540863] mb-3 sm:mb-4">
+          <h2 className="text-2xl sm:text-3xl font-bold text-brand-dark mb-3 sm:mb-4">
             Explore Our Menu
           </h2>
 
@@ -62,7 +62,7 @@ export default function Menu() {
               <select
                 value={sortBy}
                 onChange={e => setSortBy(e.target.value)}
-                className="border border-gray-300 bg-white rounded-lg px-2 py-1 text-xs sm:text-sm focus:ring-2 focus:ring-purple-400 transition"
+                className="border border-gray-300 bg-white rounded-lg px-2 py-1 text-xs sm:text-sm focus:ring-2 focus:ring-brand-primary/40 transition"
               >
                 <option value="default">Sort</option>
                 <option value="priceLow">Price: Low → High</option>
@@ -88,8 +88,8 @@ export default function Menu() {
                 className={`px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all duration-300
                   ${
                     active === cat
-                      ? "bg-gradient-to-r from-[#85409D] to-[#C67BCF] text-white shadow-md"
-                      : "bg-white border border-gray-200 hover:bg-[#92487A] hover:text-white hover:shadow-md"
+                      ? "bg-gradient-to-r from-brand-primary to-brand-secondary text-white shadow-md"
+                      : "bg-white border border-gray-200 hover:bg-brand-accent hover:text-white hover:shadow-md"
                   }`}
               >
                 {cat}

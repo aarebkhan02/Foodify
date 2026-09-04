@@ -5,7 +5,7 @@ export default function MobileNav() {
 
   const linkClass = (path) =>
     `flex-1 text-center py-3 ${
-      pathname === path ? "text-[#85409D] font-bold" : "text-gray-500"
+      pathname === path ? "text-brand-primary font-bold" : "text-gray-500"
     }`
 
   return (

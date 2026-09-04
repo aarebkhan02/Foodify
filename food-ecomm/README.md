@@ -1,16 +1,112 @@
-# React + Vite
+# MasalaDiaries
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+MasalaDiaries is a modern food ordering and restaurant discovery web app built with React and Vite. It includes a landing page, category browsing, food menu filtering/search, cart management, and checkout flow with a responsive mobile-first UI.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Hero section with rotating promotional carousel
+- Restaurant-style category cards
+- Food menu with search, category filter, and sorting
+- Add-to-cart functionality with quantity management
+- Persistent cart using localStorage
+- Responsive navigation for desktop and mobile
+- Auth page and order placement flow
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite
+- React Router DOM
+- Tailwind CSS
+- Framer Motion
+- React Icons / Lucide React
+- LocalStorage for cart persistence
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+food-ecomm/
+├── public/
+│   ├── hero/
+│   └── Products/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── context/
+│   ├── data/
+│   ├── pages/
+│   ├── App.css
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── eslint.config.js
+├── index.html
+├── package.json
+├── vite.config.js
+├── README.md
+└── .gitignore
+```
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- npm or yarn
+
+### Installation
+
+```bash
+npm install
+```
+
+### Run the app locally
+
+```bash
+npm run dev
+```
+
+Then open the local URL shown in the terminal, usually:
+
+```bash
+http://localhost:5173
+```
+
+### Build for production
+
+```bash
+npm run build
+```
+
+### Preview production build
+
+```bash
+npm run preview
+```
+
+## Available Scripts
+
+```bash
+npm run dev      # start the Vite development server
+npm run build    # build the production bundle
+npm run preview  # preview the production build locally
+npm run lint     # run ESLint checks
+```
+
+## App Overview
+
+The app is structured around a food e-commerce flow:
+
+- Home page showcases the brand and featured categories
+- Menu page allows users to browse and filter dishes
+- Cart page manages selected items and quantity adjustments
+- Place order page handles checkout flow
+- Auth page provides login/signup access
+
+## Notes
+
+This project uses static demo food data stored in the app and local storage for cart persistence, making it suitable for frontend learning, UI prototyping, or restaurant app mockups.
+
+## License
+
+This project is for educational/demo purposes.
